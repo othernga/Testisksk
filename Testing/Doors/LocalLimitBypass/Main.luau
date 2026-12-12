@@ -190,7 +190,7 @@ G.g2.Objects = {
 	PathLights = {}
 }
 
-G.g2.Globals.IncompatibleMessage = "Your executor doesn't support this feature."
+G.g2.Globals.IncompatibleMessage = "You have a bad executer."
 
 G.g2.Functions.CheckCompatability = function(Array)
 	for _, Name in Array do
@@ -217,7 +217,7 @@ G.g3.Entities = {
 	},
 	["Creak-HALLOWEEN26"] = {
 		Alias = "CreakHalloween",
-		NotifyMessage = { Title = "Sir Abraham Creakstopher II spawned", Body = "He scary"}
+		NotifyMessage = { Title = "Sir Abraham Creakstopher II spawned", Body = "He scary. He is like creak but cool"}
 	},
 	["TV_Stand"] = {
 		Alias = "Noise_TV",
@@ -229,7 +229,7 @@ G.g3.Entities = {
 	},
 	["StemsEntity"] = {
 	    Alias = 'Balls',
-		NotifyMessage = { Title = "Balls", Body = "Balls."}
+		NotifyMessage = { Title = "Stems have spawned.", Body = "cook them for more scrap."}
 	},
 	["NoiseModel"] = {
 		Alias = 'Noise',
@@ -269,7 +269,7 @@ G.g3.Entities = {
 	},
 	["Lookman"] = {
 		Alias = "Eyes",
-		NotifyMessage = { Title = "Entity 'Eyes' has spawned.", Body = "Avoid looking at it." }
+		NotifyMessage = { Title = "Entity 'Lookman' has spawned.", Body = "Avoid looking at it." }
 	},
 	["BackdoorRush"] = {
 		Alias = "Blitz",
@@ -289,7 +289,7 @@ G.g3.Entities = {
 	},
 	["A120"] = {
 		Alias = "A-120",
-		NotifyMessage = { Title = "Entity 'A-120' has spawned.", Body = "Find a hiding spot." }
+		NotifyMessage = { Title = "Entity 'A-120' has spawned.", Body = "Find a hiding spot (god mode doesn't work." }
 	},
 	["GloombatSwarm"] = {
 		Alias = "Gloombat Swarm",
@@ -321,7 +321,7 @@ G.g3.Entities = {
 	},
 	["SallyMoving"] = {
 		Alias = "Sally",
-		NotifyMessage = { Title = "Entity 'Sally' has spawned.", Body = "Find her horse and rop it." }
+		NotifyMessage = { Title = "Entity 'Sally' has spawned.", Body = "Find her horse and drop it." }
 	}
 }
 
@@ -379,10 +379,10 @@ G.g3.ItemNames = {
 	["Bandage"]           = "Bandage",
 	["StarVial"]          = "Starlight Vial",
 	["StarBottle"]        = "Starlight Bottle",
-	["StarJug"]           = "Starlight Barrel",
+	["StarJug"]           = "Starlight jug",
 	["Shakelight"]        = "Gummy Flashlight",
 	["Straplight"]        = "Straplight",
-	["Bulklight"]         = "Spotlight",
+	["Bulklight"]         = "Bulklight",
 	["Battery"]           = "Battery",
 	["Candle"]            = "Candle",
 	["Crucifix"]          = "Crucifix",
