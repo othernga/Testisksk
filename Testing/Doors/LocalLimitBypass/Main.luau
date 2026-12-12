@@ -221,7 +221,7 @@ G.g3.Entities = {
 	},
 	["TV_Stand"] = {
 		Alias = "Noise_TV",
-		NotifyMessage = { Title = "Noise tv spawned.", Body = "Dont get near it" }
+		NotifyMessage = { Title = "Noise tv spawned.", Body = "Dont get near it or break it" }
 	},
 	[G.g3.PortraitName] = {
 		Alias = "Portrait",
@@ -269,11 +269,11 @@ G.g3.Entities = {
 	},
 	["Lookman"] = {
 		Alias = "Eyes",
-		NotifyMessage = { Title = "Entity 'Lookman' has spawned.", Body = "Avoid looking at it." }
+		NotifyMessage = { Title = "Entity 'Eyes' has spawned.", Body = "Avoid looking at it." }
 	},
 	["BackdoorRush"] = {
 		Alias = "Blitz",
-		NotifyMessage = { Title = "Entity 'Blitz' has spawned.", Body = "Find a hiding spot." }
+		NotifyMessage = { Title = "Entity 'Blitz' has spawned.", Body = "Find a hiding spot but it might stall in a  room." }
 	},
 	["BackdoorLookman"] = {
 		Alias = "Lookman",
@@ -313,7 +313,7 @@ G.g3.Entities = {
 	},
 	["CustomEntity"] = {
 		Alias = "Custom Entity",
-		NotifyMessage = { Title = "Entity 'Custom Entity' has spawned.", Body = "Find a hiding spot." }
+		NotifyMessage = { Title = "Entity 'Custom Entity' has spawned.", Body = "Find a hiding spot or dont." }
 	},
 	["FrozenAmbush"] = {
 		Alias = "Frozen Ambush",
